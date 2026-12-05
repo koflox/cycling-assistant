@@ -70,7 +70,7 @@ googleServices = "4.6.0"
 timber = "5.0.1"
 
 # HTTP Client
-ktor = "3.6.1"
+ktor = "3.6.2"
 
 # AndroidX Browser (Custom Tabs)
 androidxBrowser = "1.10.0"
