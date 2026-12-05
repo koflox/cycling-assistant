@@ -37,7 +37,7 @@ javaxInject = "1"
 
 # Room Database
 room = "2.8.5"
-sqlcipher = "4.20.0"
+sqlcipher = "4.21.0"
 sqliteKtx = "2.7.1"
 
 # DataStore
