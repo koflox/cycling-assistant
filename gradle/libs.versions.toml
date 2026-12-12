@@ -30,7 +30,7 @@ coroutinesCore = "1.11.0"
 coroutinesAndroid = "1.11.0"
 
 # Hilt DI
-hilt = "2.60.1"
+hilt = "2.61"
 hiltNavigationCompose = "1.4.0"
 
 javaxInject = "1"
