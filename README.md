@@ -48,7 +48,7 @@ Pre-built APKs are attached to each [GitHub Release](https://github.com/koflox/c
 
 | File | Use it if |
 |---|---|
-| `app-arm64-v8a-release.apk` | Modern phones (Android 7+ arm64). **Recommended for most users — smallest download.** |
+| `app-arm64-v8a-release.apk` | Modern phones (Android 7+ arm64) |
 | `app-x86_64-release.apk` | x86_64 devices and emulators |
 | `app-universal-release.apk` | Unsure / any device — works everywhere, larger download |
 
