@@ -11,7 +11,7 @@
 | Android lifecycle | Manual `inject()` / `koinViewModel()` | First-party `@AndroidEntryPoint` with lifecycle-aware injection |
 | KSP compatibility | N/A (runtime reflection) | KSP backend (already used for Room) |
 
-The primary driver was **compile-time DI graph validation**. With ~30 modules and 52 DI files, runtime Koin errors were only caught during testing or in production. Hilt catches all missing bindings at build time.
+The primary driver was compile-time DI graph validation.
 
 ## Strategy
 
